@@ -1,5 +1,10 @@
 # CHANGELOG · tunnel-fire-escape
 
+## 2026-12-06 · 友链卡片网格（d7be0cd）
+
+- 友链从单列列表改为三列自适应卡片网格，保留圆角边框、悬停反馈与原有链接文案。
+- 新增 `scripts/verify-friend-cards.mjs`：校验卡片结构 + 注入故障确认判红。
+
 ## 2026-12-06 · 全站检查：补齐 README 四语校验
 
 - 新增 `scripts/verify-readme-i18n.mjs`：校验中/英/日/韩四份 README 的语言切换栏互链、章节数、链接数、表格行数一致性，内含 3/3 故障注入自检。
