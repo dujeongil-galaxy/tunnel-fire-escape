@@ -184,6 +184,24 @@
     line-height:1.8;
   }
   footer a{color:var(--ink2)}
+
+  /* ---------- 游戏入口 ---------- */
+  a.game-cta{
+    display:inline-block;
+    margin-top:26px;
+    padding:12px 18px;
+    border:1px solid rgba(201,162,39,.55);
+    border-radius:3px;
+    background:rgba(201,162,39,.1);
+    text-decoration:none;
+    transition:.18s;
+  }
+  a.game-cta:hover{background:rgba(201,162,39,.2);border-color:#c9a227;transform:translateY(-1px)}
+  a.game-cta .gc-t{display:block;color:#e8b64c;font-weight:800;font-size:15px;line-height:1.4}
+  a.game-cta .gc-d{display:block;color:#a8aeb6;font-size:12.5px;margin-top:3px}
+  .check .game-line{margin:18px 0 0;color:#c7ccd2;font-size:13.5px;line-height:1.8}
+  .check .game-line a{color:#e8b64c;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(232,182,76,.5)}
+  .check .game-line a:hover{color:#fff;border-bottom-color:#fff}
 </style>
 </head>
 <body>
@@ -193,6 +211,10 @@
     <span class="kicker">行车安全 · 隧道火灾</span>
     <h1>隧道里前车着火，<br />你是坐车里等，还是<em>下车跑</em>？</h1>
     <p class="sub">隧道火灾里，绝大多数人不是被烧死的，是被烟呛死的。浓烟顺着隧道纵向灌进来，比人跑得还快，而且吸几口就会失去行动能力——所以这道题没有"等一等看看"的选项。</p>
+    <a class="game-cta" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener">
+      <span class="gc-t">先玩一局：隧道火灾逃生模拟 · 90 秒</span>
+      <span class="gc-d">十几个选择，每个都可能要命 —— 看你能不能活着出去 →</span>
+    </a>
   </div>
 </header>
 
@@ -340,6 +362,7 @@
       <li><b>出口</b> → 最近的人行横通道，进门、关门</li>
       <li><b>三不做</b> → 不掉头、不回头拿东西、不围观</li>
     </ol>
+    <p class="game-line">清单背完了，去 <a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener">隧道火灾逃生模拟</a> 走一遍：90 秒、十几个选择，每一步都按上面的规则判。中 / 英 / 韩 / 日四语。</p>
   </section>
 
   <h2 class="sec"><span class="num">08</span>常见问题</h2>
