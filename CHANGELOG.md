@@ -1,3 +1,8 @@
+## 2026-12-21 · be5471e · 页头「先玩一局」按钮水平居中
+
+- `a.game-cta` 由 `display:inline-block` 改为 `display:block; width:fit-content; max-width:100%; margin:26px auto 0`，在 `.hero-inner` 容器内水平居中；`margin-top` 保持 26px，与上方导语间距不变。
+- 仅调整该按钮样式，其余版式与友链真源未动。
+
 ## 2026-12-20 · 首页加入「隧道火灾逃生模拟 · 90 秒」入口
 
 - 页头导语下方新增行动按钮 `a.game-cta`，指向 https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/（新标签打开）。
