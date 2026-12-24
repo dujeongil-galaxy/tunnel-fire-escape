@@ -5,6 +5,8 @@
 
 # 隧道火灾怎么逃生？前车起火，坐车里等还是下车跑
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 一份能背下来的隧道起火自救指南：浓烟为什么比火更致命、三秒内怎么决定「进、过、弃」、弃车时钥匙为什么要留在车上、人行横通道在哪、客车起火怎么走。纯静态单页，关掉 JavaScript 也能读。
 
 **在线访问：** https://dujeongil-galaxy.github.io/tunnel-fire-escape/

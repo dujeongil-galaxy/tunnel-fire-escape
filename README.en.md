@@ -5,6 +5,8 @@
 
 # Tunnel Fire Escape: If the Car Ahead Is Burning, Wait Inside or Run?
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 A one-page survival guide for tunnel fires you can memorise: why smoke kills far more people than flames, how to make the "enter / pass / abandon" call in three seconds, why you must leave the key in the ignition, where the cross-passage doors are, and what to do if you are on a bus.
 
 **Live page:** https://dujeongil-galaxy.github.io/tunnel-fire-escape/
